@@ -1,6 +1,6 @@
 # Flint Pay
 
-Sell from your own site with a shopping cart, inventory, checkout and order tracking. If you already use Stripe, you can [connect an eligible Stripe account](https://developers.withflintpay.com/docs/guides/own-stripe-account) before your first live Flint payment. [Flint fees](https://withflintpay.com/pricing) apply in addition to Stripe fees.
+Sell from your own site with a shopping cart, inventory, checkout and order tracking. If you already use Stripe, you can [connect an eligible Stripe account](https://developers.withflintpay.com/docs/guides/own-stripe-account?ref=github-profile) before your first live Flint payment. [Flint fees](https://withflintpay.com/pricing?ref=github-profile) apply in addition to Stripe fees.
 
 **[Browse all ecommerce examples](https://github.com/flint-pay/examples)** · [Try the coffee shop in test mode](https://flint.show/) · [Create a Flint sandbox](https://app.withflintpay.com/sign-up?ref=github-profile)
 
@@ -17,4 +17,4 @@ Sell from your own site with a shopping cart, inventory, checkout and order trac
 
 ## Developer tools
 
-[API documentation](https://developers.withflintpay.com/) · [SDKs](https://github.com/flint-pay/flint-sdks) · [Flint CLI](https://github.com/flint-pay/flint-cli) · [Coding agent skills](https://github.com/flint-pay/skills)
+[API documentation](https://developers.withflintpay.com/?ref=github-profile) · [SDKs](https://github.com/flint-pay/flint-sdks) · [Flint CLI](https://github.com/flint-pay/flint-cli) · [Coding agent skills](https://github.com/flint-pay/skills)
